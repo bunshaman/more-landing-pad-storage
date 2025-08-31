@@ -1,0 +1,12 @@
+
+{
+  "name": "more-landing-pad-storage",
+  "version": "1.0.0",
+  "factorio_version": "2.0",
+  "title": "Customizable Landing Pad Storage",
+  "author": "Bunshaman",
+  "contact": "bunshaman on discord",
+  "dependencies": ["base >= 2.0.0",
+    "space-age"],
+  "description": "Allows players to customize how many storage and trash slots landing pads have."
+}

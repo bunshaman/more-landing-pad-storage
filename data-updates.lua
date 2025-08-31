@@ -1,0 +1,2 @@
+data.raw["cargo-landing-pad"]["cargo-landing-pad"].inventory_size = settings.startup["inventory-size"].value
+data.raw["cargo-landing-pad"]["cargo-landing-pad"].trash_inventory_size = settings.startup["trash-inventory-size"].value
